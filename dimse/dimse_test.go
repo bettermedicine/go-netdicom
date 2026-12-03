@@ -4,9 +4,9 @@ import (
 	"encoding/binary"
 	"testing"
 
+	"github.com/bettermedicine/go-dicom/dicomio"
 	"github.com/bettermedicine/go-netdicom/dimse"
 	"github.com/bettermedicine/go-netdicom/sopclass"
-	"github.com/grailbio/go-dicom/dicomio"
 )
 
 func testDIMSE(t *testing.T, v dimse.Message) {

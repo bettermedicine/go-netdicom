@@ -6,8 +6,8 @@ import (
 	"strings"
 	"sync"
 
+	"github.com/bettermedicine/go-dicom/dicomlog"
 	"github.com/bettermedicine/go-netdicom/dimse"
-	"github.com/grailbio/go-dicom/dicomlog"
 )
 
 // serviceDispatcher multiplexes statemachine upcall events to DIMSE commands.

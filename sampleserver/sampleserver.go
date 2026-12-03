@@ -20,12 +20,12 @@ import (
 	"strings"
 	"sync"
 
+	"github.com/bettermedicine/go-dicom"
+	"github.com/bettermedicine/go-dicom/dicomio"
+	"github.com/bettermedicine/go-dicom/dicomtag"
+	"github.com/bettermedicine/go-dicom/dicomuid"
 	"github.com/bettermedicine/go-netdicom"
 	"github.com/bettermedicine/go-netdicom/dimse"
-	"github.com/grailbio/go-dicom"
-	"github.com/grailbio/go-dicom/dicomio"
-	"github.com/grailbio/go-dicom/dicomtag"
-	"github.com/grailbio/go-dicom/dicomuid"
 )
 
 var (

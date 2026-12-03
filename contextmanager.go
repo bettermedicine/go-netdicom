@@ -3,10 +3,10 @@ package netdicom
 import (
 	"fmt"
 
+	"github.com/bettermedicine/go-dicom"
+	"github.com/bettermedicine/go-dicom/dicomlog"
+	"github.com/bettermedicine/go-dicom/dicomuid"
 	"github.com/bettermedicine/go-netdicom/pdu"
-	"github.com/grailbio/go-dicom"
-	"github.com/grailbio/go-dicom/dicomlog"
-	"github.com/grailbio/go-dicom/dicomuid"
 )
 
 type contextManagerEntry struct {

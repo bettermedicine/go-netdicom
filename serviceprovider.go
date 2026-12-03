@@ -7,11 +7,11 @@ import (
 	"fmt"
 	"net"
 
+	dicom "github.com/bettermedicine/go-dicom"
+	"github.com/bettermedicine/go-dicom/dicomio"
+	"github.com/bettermedicine/go-dicom/dicomlog"
 	"github.com/bettermedicine/go-netdicom/dimse"
 	"github.com/bettermedicine/go-netdicom/sopclass"
-	dicom "github.com/grailbio/go-dicom"
-	"github.com/grailbio/go-dicom/dicomio"
-	"github.com/grailbio/go-dicom/dicomlog"
 )
 
 // CMoveResult is an object streamed by CMove implementation.

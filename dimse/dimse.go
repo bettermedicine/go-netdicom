@@ -12,11 +12,11 @@ import (
 	"fmt"
 	"sort"
 
+	dicom "github.com/bettermedicine/go-dicom"
+	"github.com/bettermedicine/go-dicom/dicomio"
+	"github.com/bettermedicine/go-dicom/dicomlog"
+	"github.com/bettermedicine/go-dicom/dicomtag"
 	"github.com/bettermedicine/go-netdicom/pdu"
-	dicom "github.com/grailbio/go-dicom"
-	"github.com/grailbio/go-dicom/dicomio"
-	"github.com/grailbio/go-dicom/dicomlog"
-	"github.com/grailbio/go-dicom/dicomtag"
 )
 
 // Message defines the common interface for all DIMSE message types.
