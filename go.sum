@@ -1,5 +1,5 @@
-github.com/bettermedicine/go-dicom v0.0.0-20261203124633-9cac6688bb73 h1:vZqGjkryXoBp1iPHHcMf/tTaGH4QpkqtH0h9sc48mls=
-github.com/bettermedicine/go-dicom v0.0.0-20261203124633-9cac6688bb73/go.mod h1:kwlOnw7mdTI+AFu+gDpTM24pXKq4IomJSM7hAyTb4ps=
+github.com/bettermedicine/go-dicom v0.0.0-20261203130555-9a5e755d96bc h1:xNvhp7SENb/mn/GvHFrctJk94aDQgZRTZP85LuEM6KE=
+github.com/bettermedicine/go-dicom v0.0.0-20261203130555-9a5e755d96bc/go.mod h1:kwlOnw7mdTI+AFu+gDpTM24pXKq4IomJSM7hAyTb4ps=
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/gobwas/glob v0.0.0-20170212200151-51eb1ee00b6d h1:IngNQgbqr5ZOU0exk395Szrvkzes9Ilk1fmJfkw7d+M=
