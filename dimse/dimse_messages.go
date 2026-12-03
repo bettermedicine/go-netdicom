@@ -115,10 +115,10 @@ func (v *CStoreRsp) String() string {
 
 func decodeCStoreRsp(d *messageDecoder) *CStoreRsp {
 	v := &CStoreRsp{}
-	v.AffectedSOPClassUID = d.getString(dicomtag.AffectedSOPClassUID, requiredElement)
+	v.AffectedSOPClassUID = d.getString(dicomtag.AffectedSOPClassUID, optionalElement)
 	v.MessageIDBeingRespondedTo = d.getUInt16(dicomtag.MessageIDBeingRespondedTo, requiredElement)
 	v.CommandDataSetType = d.getUInt16(dicomtag.CommandDataSetType, requiredElement)
-	v.AffectedSOPInstanceUID = d.getString(dicomtag.AffectedSOPInstanceUID, requiredElement)
+	v.AffectedSOPInstanceUID = d.getString(dicomtag.AffectedSOPInstanceUID, optionalElement)
 	v.Status = d.getStatus()
 	v.Extra = d.unparsedElements()
 	return v
@@ -462,9 +462,9 @@ func decodeCMoveRsp(d *messageDecoder) *CMoveRsp {
 }
 
 type CEchoRq struct {
-	MessageID          MessageID
-	CommandDataSetType uint16
-	Extra              []*dicom.Element // Unparsed elements
+	MessageID           MessageID
+	CommandDataSetType  uint16
+	Extra               []*dicom.Element // Unparsed elements
 	AffectedSOPClassUID string
 }
 
@@ -502,6 +502,7 @@ func decodeCEchoRq(d *messageDecoder) *CEchoRq {
 	v := &CEchoRq{}
 	v.MessageID = d.getUInt16(dicomtag.MessageID, requiredElement)
 	v.CommandDataSetType = d.getUInt16(dicomtag.CommandDataSetType, requiredElement)
+	v.AffectedSOPClassUID = d.getString(dicomtag.AffectedSOPClassUID, optionalElement)
 	v.Extra = d.unparsedElements()
 	return v
 }
