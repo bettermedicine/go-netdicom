@@ -502,7 +502,7 @@ func decodeCEchoRq(d *messageDecoder) *CEchoRq {
 	v := &CEchoRq{}
 	v.MessageID = d.getUInt16(dicomtag.MessageID, requiredElement)
 	v.CommandDataSetType = d.getUInt16(dicomtag.CommandDataSetType, requiredElement)
-	v.AffectedSOPClassUID = d.getString(dicomtag.AffectedSOPClassUID, requiredElement)
+	v.AffectedSOPClassUID = d.getString(dicomtag.AffectedSOPClassUID, optionalElement)
 	v.Extra = d.unparsedElements()
 	return v
 }
