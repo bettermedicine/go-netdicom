@@ -3,7 +3,7 @@ module github.com/bettermedicine/go-netdicom
 go 1.22.3
 
 require (
-	github.com/bettermedicine/go-dicom v0.0.0-20261203130555-9a5e755d96bc
+	github.com/bettermedicine/go-dicom v0.1.0
 	github.com/stretchr/testify v1.2.2
 )
 
