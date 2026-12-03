@@ -3,9 +3,9 @@ package netdicom
 import (
 	"testing"
 
+	"github.com/bettermedicine/go-dicom"
+	"github.com/bettermedicine/go-dicom/dicomuid"
 	"github.com/bettermedicine/go-netdicom/pdu"
-	"github.com/grailbio/go-dicom"
-	"github.com/grailbio/go-dicom/dicomuid"
 	"github.com/stretchr/testify/require"
 )
 

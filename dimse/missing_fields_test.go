@@ -4,11 +4,11 @@ import (
 	"encoding/binary"
 	"testing"
 
+	"github.com/bettermedicine/go-dicom"
+	"github.com/bettermedicine/go-dicom/dicomio"
+	"github.com/bettermedicine/go-dicom/dicomtag"
 	"github.com/bettermedicine/go-netdicom/dimse"
 	"github.com/bettermedicine/go-netdicom/sopclass"
-	"github.com/grailbio/go-dicom"
-	"github.com/grailbio/go-dicom/dicomio"
-	"github.com/grailbio/go-dicom/dicomtag"
 )
 
 // readElements decodes a command made of exactly the given elements, so a

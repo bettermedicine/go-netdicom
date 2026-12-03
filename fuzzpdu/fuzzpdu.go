@@ -5,9 +5,9 @@ import (
 	"encoding/binary"
 	"flag"
 
+	"github.com/bettermedicine/go-dicom/dicomio"
 	"github.com/bettermedicine/go-netdicom/dimse"
 	"github.com/bettermedicine/go-netdicom/pdu"
-	"github.com/grailbio/go-dicom/dicomio"
 )
 
 func init() {
